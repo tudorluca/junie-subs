@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# local runtime / logs
+*.log
+
+# secrets & credential stores — these live OUTSIDE this repo by design; these
+# rules are defense-in-depth so a stray copy can never be committed.
+*client_key*
+cliproxyapi.conf*
+*.bak
+*.bak.*
+.env
+.env.*
+auth.json
+.credentials.json
+**/.cli-proxy-api/
+**/.codex/
+**/.junie/models/
