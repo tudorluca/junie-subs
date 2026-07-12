@@ -1,5 +1,7 @@
 # Four-Way Comparison: alex vs. dario vs. meridian vs. CLIProxyAPI
 
+**Source repositories:** [meridian](https://github.com/rynfar/meridian) · [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) · [alex](https://github.com/madhavajay/alex) · [dario](https://github.com/askalf/dario)
+
 ## TL;DR
 - **CLIProxyAPI exists, is real, and is by far the largest of the four**: a Go proxy (router-for-me org, originally luispater) with ~40k stars (the live GitHub header read 40.1k–40.5k on Jul 12, 2026), 6.6k forks, 2,909 commits, 732+ releases, latest **v7.2.69 (Jul 12, 2026, 13:38 UTC, signed by luispater/Luis Pater)**, MIT-licensed. It is a broad multi-provider CLI-subscription gateway centered on Google (Gemini CLI/Antigravity/AI Studio/Vertex) and OpenAI Codex, with Claude, Grok, Qwen, iFlow, Kimi as additional providers.
 - **The hypothesis is CONFIRMED with a caveat**: CLIProxyAPI is a broader, more mature, more Google/Gemini-and-Codex-centric superset of `alex`'s core proxy function — but unlike the "no fingerprint spoofing" framing, its Claude support DOES include an opt-in fingerprint/cloak layer (Claude Code system-prompt injection, zero-width sensitive-word obfuscation, cached user_id, experimental cch request signing), putting its Claude path philosophically closer to `dario` than to `meridian`.

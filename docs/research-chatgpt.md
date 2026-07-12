@@ -3,6 +3,8 @@
 **Research date:** 12 July 2026  
 **Scope:** Architecture, provider and protocol coverage, authentication, routing, observability, extensibility, operational maturity, security posture, failure modes, and practical selection guidance.
 
+**Source repositories:** [meridian](https://github.com/rynfar/meridian) · [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) · [alex](https://github.com/madhavajay/alex) · [dario](https://github.com/askalf/dario)
+
 ## Executive conclusion
 
 These projects overlap at the HTTP boundary, but they are not interchangeable.

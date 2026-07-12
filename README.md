@@ -18,8 +18,9 @@ _Last updated: 2026-07-13._
 ## Background & tool choice
 
 These backends were chosen after comparing the main subscription-proxy options
-(meridian, CLIProxyAPI, alex, dario) on architecture, provider coverage, auth
-model, and account risk — landing on **meridian** for Claude (official Agent SDK
+([meridian](https://github.com/rynfar/meridian), [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI), [alex](https://github.com/madhavajay/alex), [dario](https://github.com/askalf/dario))
+on architecture, provider coverage, auth model, and account risk — landing on
+**meridian** for Claude (official Agent SDK
 path, lowest ban risk) and **CLIProxyAPI** for Codex (broad OAuth-backed
 gateway). The two independent comparisons that drove the decision:
 
@@ -376,6 +377,7 @@ The `bash -lc` wrapper picks up `meridian` from your mise-activated PATH.
   [Environment variables](https://junie.jetbrains.com/docs/environment-variables.html) ·
   [CLI reference](https://junie.jetbrains.com/docs/parameters.html)
 - [meridian](https://github.com/rynfar/meridian) · [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) · [OpenCode Zen](https://opencode.ai/docs/zen/)
+- Alternatives compared: [alex](https://github.com/madhavajay/alex) · [dario](https://github.com/askalf/dario)
 
 ---
 
