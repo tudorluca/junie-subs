@@ -11,7 +11,20 @@ Everything is bound to **localhost**. Personal, single-developer use. See the
 ToS note at the bottom — this leans on consumer subscriptions in a way both
 vendors disfavor; the account risk is yours.
 
-_Last updated: 2026-07-12._
+_Last updated: 2026-07-13._
+
+---
+
+## Background & tool choice
+
+These backends were chosen after comparing the main subscription-proxy options
+(meridian, CLIProxyAPI, alex, dario) on architecture, provider coverage, auth
+model, and account risk — landing on **meridian** for Claude (official Agent SDK
+path, lowest ban risk) and **CLIProxyAPI** for Codex (broad OAuth-backed
+gateway). The two independent comparisons that drove the decision:
+
+- [`docs/research-claude.md`](docs/research-claude.md)
+- [`docs/research-chatgpt.md`](docs/research-chatgpt.md)
 
 ---
 
