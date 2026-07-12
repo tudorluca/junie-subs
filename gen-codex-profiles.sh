@@ -7,8 +7,8 @@
 #
 # Writes one ~/.junie/models/<id>.json per model (apiType OpenAICompletion) and
 # prunes stale profiles that point at this proxy but list a model id it no
-# longer serves. Profiles pointing elsewhere (e.g. claude-* -> meridian on
-# :3456) are never touched.
+# longer serves. Profiles pointing elsewhere (e.g. claude-* -> the active
+# meridian/dario backend on :3456) are never touched.
 set -euo pipefail
 
 CONF="${CLIPROXY_CONF:-/usr/local/etc/cliproxyapi.conf}"
